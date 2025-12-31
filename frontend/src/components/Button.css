@@ -1,0 +1,621 @@
+.styled-button1 {
+  background-color: white;  
+  color: black;  
+  padding: 10px 20px;  
+  border: 2px solid lightgray;  
+  border-radius: 5px; 
+  cursor: pointer;  
+  font-size: 16px; 
+  position: absolute;
+  top: 33%;
+  left: 52%;
+}
+
+.styled-button2 {
+  background-color: rgba(34,149,172,1);  
+  color:white; 
+  padding: 10px 20px; 
+  border: none;  
+  border-radius: 5px; 
+  cursor: pointer; 
+  font-size: 16px;
+  position: absolute;
+  top: 33%;
+  left: 61.8%;
+}
+
+.styled-button3 {
+  background-color: rgb(243, 243, 243);  
+  color:black;  
+  padding: 8px 35px;  
+  border: none;  
+  border-radius: 5px; 
+  cursor: pointer; 
+  font-size: 16px;  
+  position: absolute;
+  top: 17.5%;
+  left: 1%;
+}
+
+.styled-button4 {
+  background-color: white;  
+  color:black;  
+  padding: 8px 35px;  
+  border: 2px solid rgb(234, 233, 233);  
+  border-radius: 5px; 
+  cursor: pointer;  
+  font-size: 16px;  
+  position: absolute;
+  top: 17.5%;
+  left: 9.5%;
+}
+
+.styled-button5 {
+  background-color: white;  
+  color:black; 
+  padding: 15px 20px;  
+  border-radius: 5px;  
+  cursor: pointer;  
+  font-size: 16px;  
+  border: 2px solid rgb(231, 230, 230); 
+  position: absolute;
+  top: 91%;
+  left:0.7%;
+}
+
+
+.styled-button6 {
+  background-color: white;  
+  color:black;  
+  padding: 15px 20px; 
+  border: 2px solid rgb(231, 230, 230);  
+  border-radius: 5px; 
+  cursor: pointer;
+  font-size: 16px;  
+  position: absolute;
+  top: 91%;
+  left: 4.6%;
+}
+
+
+
+.styled-button7 {
+  background-color: white;  
+  color:black;  
+  padding: 15px 20px; 
+  border: 2px solid rgb(231, 230, 230);  
+  border-radius: 5px;  
+  cursor: pointer;  
+  font-size: 16px;  
+  position: absolute;
+  top: 91%;
+  left:11%;
+}
+
+
+.styled-button8 {
+  background-color: white; 
+  color:black; 
+  padding: 15px 20px; 
+  border: 2px solid rgb(231, 230, 230); 
+  border-radius: 5px;  
+  cursor: pointer; 
+  font-size: 16px;  
+  position: absolute;
+  top: 45%;
+  left:25%;
+}
+
+.styled-button9 {
+  background-color: white; 
+  color:black;
+  padding: 15px 20px; 
+  border: 2px solid rgb(231, 230, 230);  
+  border-radius: 5px; 
+  cursor: pointer; 
+  font-size: 16px;
+  position: absolute;
+  top: 45%;
+  left:40%;
+}
+
+.styled-button10 {
+  background-color: white;  
+  color:black;  
+  padding: 15px 20px;  
+  border: 2px solid rgb(231, 230, 230);  
+  border-radius: 5px;  
+  cursor: pointer;  
+  font-size: 16px; 
+  position: absolute;
+  top: 45%;
+  left:55%;
+}
+
+.styled-button11 {
+  background-color: white; 
+  color:black; 
+  padding: 15px 20px;  
+  border: 2px solid rgb(231, 230, 230);  
+  border-radius: 5px;  
+  cursor: pointer;  
+  font-size: 16px;  
+  position: absolute;
+  top: 45%;
+  left:70%;
+}
+
+.styled-button12 {
+  background-color: white; 
+  color:black; 
+  padding: 15px 20px;  
+  border: 2px solid rgb(231, 230, 230); 
+  border-radius: 5px; 
+  cursor: pointer;  
+  font-size: 16px;  
+  position: absolute;
+  top: 45%;
+  left:85%;
+}
+
+.styled-button13 {
+  background-color: white; 
+  color:black; 
+  padding: 15px 28px;  
+  border: 2px solid rgb(231, 230, 230);  
+  border-radius: 5px;  
+  cursor: pointer;  
+  font-size: 16px;  
+  position: absolute;
+  top: 55%;
+  left:25%;
+}
+
+
+.styled-button14 {
+  background-color: white;  
+  color:black;  
+  padding: 15px 28px;  
+  border: 2px solid rgb(231, 230, 230);  
+  border-radius: 5px;  
+  cursor: pointer;  
+  font-size: 16px; 
+  position: absolute;
+  top: 55%;
+  left:40%;
+}
+
+.styled-button15 {
+  background-color: white; 
+  color:black;  
+  padding: 15px 28px; 
+  border: 2px solid rgb(231, 230, 230);  
+  border-radius: 5px; 
+  cursor: pointer;  
+  font-size: 16px;  
+  position: absolute;
+  top: 55%;
+  left:55%;
+}
+
+.styled-button16 {
+  background-color: white; 
+  color:black;  
+  padding: 15px 28px; 
+  border: 2px solid rgb(231, 230, 230); 
+  border-radius: 5px;  
+  cursor: pointer;  
+  font-size: 16px; 
+  position: absolute;
+  top: 55%;
+  left:70%;
+}
+
+.styled-button17 {
+  background-color: white; 
+  color:black; 
+  padding: 15px 40px;  
+  border: 2px solid rgb(231, 230, 230); 
+  border-radius: 5px;  
+  cursor: pointer;  
+  font-size: 16px;  
+  position: absolute;
+  top: 55%;
+  left:85%;
+}
+
+.styled-button18 {
+  background-color: white; 
+  color:black; 
+  padding: 15px 37px; 
+  border: 2px solid rgb(231, 230, 230);
+  border-radius: 5px; 
+  cursor: pointer;  
+  font-size: 16px;  
+  position: absolute;
+  top: 65%;
+  left:25%;
+}
+
+.styled-button19 {
+  background-color: white; 
+  color:black;  
+  padding: 15px 28px;  
+  border: 2px solid rgb(231, 230, 230);  
+  border-radius: 5px; 
+  cursor: pointer; 
+  font-size: 16px; 
+  position: absolute;
+  top: 65%;
+  left:40%;
+}
+
+.styled-button20 {
+  background-color: white;  
+  color:black; 
+  padding: 15px 22px; 
+  border: 2px solid rgb(231, 230, 230);  
+  border-radius: 5px; 
+  cursor: pointer; 
+  font-size: 16px;  
+  position: absolute;
+  top: 65%;
+  left:55%;
+}
+
+.styled-button21 {
+  background-color: white; 
+  color:black;  
+  padding: 15px 22px;  
+  border: 2px solid rgb(231, 230, 230);
+  border-radius: 5px;
+  cursor: pointer; 
+  font-size: 16px; 
+  position: absolute;
+  top: 65%;
+  left:70%;
+}
+
+.styled-button22 {
+  background-color: white; 
+  color:black; 
+  padding: 15px 28px; 
+  border: 2px solid rgb(231, 230, 230);
+  border-radius: 5px; 
+  cursor: pointer;  
+  font-size: 16px; 
+  position: absolute;
+  top: 65%;
+  left:85%;
+}
+
+.styled-button23 {
+  background-color: white;  
+  color:black; 
+  padding: 15px 28px;  
+  border: 2px solid rgb(231, 230, 230); 
+  border-radius: 5px; 
+  cursor: pointer;  
+  font-size: 16px;  
+  position: absolute;
+  top: 75%;
+  left:25%;
+}
+
+.styled-button24 {
+  background-color: white;  
+  color:black;
+  padding: 15px 28px;  
+  border: 2px solid rgb(231, 230, 230); 
+  border-radius: 5px;  
+  cursor: pointer; 
+  font-size: 16px; 
+  position: absolute;
+  top: 75%;
+  left:40%;
+}
+
+.styled-button25 {
+  background-color: white;  
+  color:black;  
+  padding: 15px 15.5px; 
+  border: 2px solid rgb(231, 230, 230);  
+  border-radius: 5px; 
+  cursor: pointer;  
+  font-size: 16px;  
+  position: absolute;
+  top: 75%;
+  left:55%;
+}
+
+.styled-button26 {
+  background-color: white;  
+  color:black; 
+  padding: 15px 15.5px;  
+  border: 2px solid rgb(231, 230, 230); 
+  border-radius: 5px; 
+  cursor: pointer;  
+  font-size: 16px; 
+  position: absolute;
+  top: 75%;
+  left:70%;
+}
+
+.styled-button27 {
+  background-color: white;  
+  color:black;  
+  padding: 15px 28px;  
+  border: 2px solid rgb(231, 230, 230); 
+  border-radius: 5px;
+  cursor: pointer; 
+  font-size: 16px; 
+  position: absolute;
+  top: 75%;
+  left:85%;
+}
+
+.styled-button28 {
+  background-color: rgb(253, 253, 203);  
+  color:black;
+  padding: 25px 35px;  
+  border: 2px solid rgb(235, 235, 235); 
+  border-radius: 5px;  
+  cursor: pointer;  
+  font-size: 16px;
+  position: absolute;
+  top: 10%;
+  left:25%;
+}
+
+.styled-button29 {
+  background-color: rgb(253, 253, 203);
+  color:black;  
+  padding: 25px 35px;  
+  border: 2px solid rgb(235, 235, 235);
+  border-radius: 5px;
+  cursor: pointer;  
+  font-size: 16px; 
+  position: absolute;
+  top: 10%;
+  left:40%;
+}
+
+.styled-button30 {
+  background-color: rgb(253, 253, 203); 
+  color:black; 
+  padding: 25px 44px;  
+  border: 2px solid rgb(235, 235, 235);  
+  border-radius: 5px;  
+  cursor: pointer;  
+  font-size: 16px;  
+  position: absolute;
+  top: 10%;
+  left:55%;
+}
+
+
+.styled-button31 {
+  background-color: rgb(253, 253, 203);  
+  color:black; 
+  padding: 25px 44px;  
+  border: 2px solid rgb(235, 235, 235); 
+  border-radius: 5px; 
+  cursor: pointer; 
+  font-size: 16px;  
+  position: absolute;
+  top: 10%;
+  left:70%;
+}
+
+
+.styled-button32 {
+  background-color: rgb(253, 253, 203); 
+  color:black; 
+  padding: 25px 35px;  
+  border: 2px solid rgb(235, 235, 235);  
+  border-radius: 5px; 
+  cursor: pointer;
+  font-size: 16px; 
+  position: absolute;
+  top: 10%;
+  left:85%;
+}
+
+.styled-button33 {
+  background-color: rgb(253, 253, 203); 
+  color:black; 
+  padding: 25px 44px;  
+  border: 2px solid rgb(235, 235, 235);  
+  border-radius: 5px; 
+  cursor: pointer; 
+  font-size: 16px;  
+  position: absolute;
+  top: 30%;
+  left:25%;
+}
+
+.styled-button34 {
+  background-color: rgb(253, 253, 203); 
+  color:black; 
+  padding: 25px 44px;  
+  border: 2px solid rgb(235, 235, 235);  
+  border-radius: 5px; 
+  cursor: pointer;  
+  font-size: 16px;  
+  position: absolute;
+  top: 30%;
+  left:40%;
+}
+
+.styled-button35 {
+  background-color: rgb(253, 253, 203); 
+  color:black;  
+  padding: 25px 52px;  
+  border: 2px solid rgb(235, 235, 235); 
+  border-radius: 5px; 
+  cursor: pointer;  
+  font-size: 16px;  
+  position: absolute;
+  top: 30%;
+  left:55%;
+}
+
+.styled-button36 {
+  background-color: rgb(253, 253, 203); 
+  color:black; 
+  padding: 25px 51px; 
+  border: 2px solid rgb(235, 235, 235); 
+  border-radius: 5px; 
+  cursor: pointer; 
+  font-size: 16px;
+  position: absolute;
+  top: 30%;
+  left:70%;
+}
+
+.styled-button37 {
+  background-color: rgb(253, 253, 203); 
+  color:black; 
+  padding: 25px 54px;  
+  border: 2px solid rgb(235, 235, 235);  
+  border-radius: 5px; 
+  cursor: pointer; 
+  font-size: 16px; 
+  position: absolute;
+  top: 30%;
+  left:85%;
+}
+
+
+.styled-button38 {
+  background-color: rgb(253, 253, 203);  
+  color:black; 
+  padding: 25px 53px; 
+  border: 2px solid rgb(235, 235, 235);  
+  border-radius: 5px;
+  cursor: pointer;  
+  font-size: 16px;  
+  position: absolute;
+  top: 50%;
+  left:25%;
+}
+
+.styled-button39 {
+  background-color: rgb(253, 253, 203); 
+  color:black; 
+  padding: 25px 44px; 
+  border: 2px solid rgb(235, 235, 235);  
+  border-radius: 5px;  
+  cursor: pointer;  
+  font-size: 16px; 
+  position: absolute;
+  top: 50%;
+  left:40%;
+}
+
+.styled-button40 {
+  background-color: rgb(253, 253, 203); 
+  color:black;
+  padding: 25px 44px;  
+  border: 2px solid rgb(235, 235, 235); 
+  border-radius: 5px;
+  cursor: pointer;  
+  font-size: 16px;
+  position: absolute;
+  top: 50%;
+  left:55%;
+}
+
+
+.styled-button41 {
+  background-color: rgb(253, 253, 203); 
+  color:black;  
+  padding: 25px 44px;  
+  border: 2px solid rgb(235, 235, 235); 
+  border-radius: 5px;
+  cursor: pointer; 
+  font-size: 16px;
+  position: absolute;
+  top: 50%;
+  left:70%;
+}
+
+.styled-button42 {
+  background-color: rgb(253, 253, 203); 
+  color:black; 
+  padding: 25px 44px; 
+  border: 2px solid rgb(235, 235, 235); 
+  border-radius: 5px; 
+  cursor: pointer;
+  font-size: 16px;
+  position: absolute;
+  top: 50%;
+  left:85%;
+}
+
+.styled-button43 {
+  background-color: rgb(253, 253, 203); 
+  color:black;
+  padding: 25px 44px;
+  border: 2px solid rgb(235, 235, 235);
+  border-radius: 5px; 
+  cursor: pointer;
+  font-size: 16px;
+  position: absolute;
+  top: 70%;
+  left:25%;
+}
+
+.styled-button44 {
+  background-color: rgb(253, 253, 203); 
+  color:black;
+  padding: 25px 44px;
+  border: 2px solid rgb(235, 235, 235);
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px; 
+  position: absolute;
+  top: 70%;
+  left:40%;
+}
+
+.styled-button45 {
+  background-color: rgb(253, 253, 203); 
+  color:black;
+  padding: 25px 35px; 
+  border: 2px solid rgb(235, 235, 235);
+  border-radius: 5px;
+  cursor: pointer; 
+  font-size: 16px;
+  position: absolute;
+  top: 70%;
+  left:55%;
+}
+
+.styled-button46 {
+  background-color: rgb(253, 253, 203);
+  color:black; 
+  padding: 25px 35px; 
+  border: 2px solid rgb(235, 235, 235);
+  border-radius: 5px;
+  cursor: pointer; 
+  font-size: 16px; 
+  position: absolute;
+  top: 70%;
+  left:70%;
+}
+
+.styled-button47 {
+  background-color: rgb(253, 253, 203); 
+  color:black; 
+  padding: 25px 44px; 
+  border: 2px solid rgb(235, 235, 235); 
+  border-radius: 5px; 
+  cursor: pointer;  
+  font-size: 16px;  
+  position: absolute;
+  top: 70%;
+  left:85%;
+}
+
+

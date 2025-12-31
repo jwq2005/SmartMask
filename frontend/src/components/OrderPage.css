@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter&display=swap');
+
+.order-container {
+  max-width: 1500px; 
+  margin: 30px auto;
+  padding: 32px;
+  background-color: #fffaf6; 
+  border-radius: 24px;
+  box-shadow: 3px 0 12px rgba(0,0,0,0.06); 
+  font-family: 'Inter', sans-serif;
+  color: #4a4a4a; 
+}
+
+.order-header {
+  font-weight: 700;
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.order-search-area {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+
+.order-search-group {
+  display: flex;
+  align-items: center;
+  gap: 10px; 
+}
+
+.order-input {
+  padding: 10px 14px;
+  border-radius: 16px;
+  border: 1.8px solid #a0b2c0;
+  font-size: 16px;
+  width: 240px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.order-input:focus {
+  border-color: #7aa7f7;
+  box-shadow: 0 0 8px #d0e4fc;
+}
+
+.order-button {
+  padding: 14px 22px;
+  border-radius: 16px;
+  border: 1.8px solid #a0b2c0;
+  background-color: #e7f0fd;
+  color: #4a4a4a;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.order-button:hover {
+  background-color: #d0e4fc;
+  border-color: #7aa7f7;
+}
+
+.order-error {
+  color: #d14343;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.order-loading {
+  text-align: center;
+  color: #7aa7f7;
+}
+
+.order-empty {
+  text-align: center;
+  font-style: italic;
+  color: #a0b2c0;
+}
+
+.order-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+  text-align: center;
+}
+
+.order-table th {
+  background-color: #e7f0fd;
+  padding: 14px 10px;
+  border-bottom: 2px solid #a0b2c0;
+}
+
+.order-table td {
+  padding: 14px 10px;
+  border-bottom: 1.5px solid #d9dfee;
+}
+
+.order-row:hover {
+  background-color: #f3f8ff;
+}
+
+.order-copy-button {
+  padding: 8px 14px;
+  border-radius: 16px;
+  border: 1.8px solid #a0b2c0;
+  background-color: #f3f8ff;
+  color: #4a4a4a;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.order-copy-button:hover {
+  background-color: #d0e4fc;
+  border-color: #7aa7f7;
+}
+
+.order-button-margin-left {
+  margin-left: 200px; 
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right:0;
+  bottom:0;
+  background-color: rgba(0,0,0,0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.modal-content {
+  background-color: white;
+  padding: 24px;
+  border-radius: 16px;
+  width: 400px;
+  max-width: 90%;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.25);
+}
+
+
