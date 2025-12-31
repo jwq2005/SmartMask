@@ -1,0 +1,40 @@
+server:
+  port: 9001
+
+spring:
+  application:
+    name: auth
+
+  config:
+    import: "nacos:config?dataId=auth.yaml"
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/smartmask?useUnicode=true&characterEncoding=utf-8&serverTimezone=Asia/Shanghai
+    username: root
+    password: jingwenqi2005
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      database: 0
+
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 127.0.0.1:8848
+      config:
+        server-addr: 127.0.0.1:8848
+        file-extension: yaml
+
+sa-token:
+  token-name: satoken
+  token-dao: redis
+  is-read-cookie: true
+  is-write-cookie: true

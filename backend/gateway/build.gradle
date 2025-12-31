@@ -1,0 +1,37 @@
+plugins {
+    id 'java'
+    id 'org.springframework.boot' version '3.0.6'
+    id 'io.spring.dependency-management' version '1.1.6'
+}
+
+group = 'com.example.gateway'
+version = '0.0.1-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencyManagement {
+    imports {
+        mavenBom "org.springframework.cloud:spring-cloud-dependencies:2022.0.4"
+    }
+}
+
+dependencies {
+    implementation 'org.springframework.boot:spring-boot-starter-webflux'
+    implementation 'org.springframework.cloud:spring-cloud-starter-gateway'
+
+    implementation 'org.springframework.boot:spring-boot-starter-data-redis'
+
+    implementation 'cn.dev33:sa-token-reactor-spring-boot3-starter:1.44.0'
+    implementation 'cn.dev33:sa-token-redis-jackson:1.44.0'
+    implementation 'org.apache.commons:commons-pool2'
+
+    implementation 'com.alibaba.cloud:spring-cloud-starter-alibaba-nacos-discovery:2022.0.0.0'
+    implementation 'com.alibaba.cloud:spring-cloud-starter-alibaba-nacos-config:2022.0.0.0'
+
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+}

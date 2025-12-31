@@ -1,0 +1,13 @@
+rootProject.name = 'SmartMask2024'
+
+include 'common'
+include 'gateway'
+include 'auth'
+include 'user-service'
+include 'product-service'
+include 'order-service'
+include 'conversation-service'
+include 'mask-service'
+include 'page-service'
+include 'rating-service'
+include 'config'

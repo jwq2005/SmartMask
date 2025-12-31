@@ -1,0 +1,61 @@
+plugins {
+    id 'java'
+    id 'org.springframework.boot' version '3.0.6'
+    id 'io.spring.dependency-management' version '1.1.6'
+}
+
+group = 'com.example'
+version = '0.0.1-SNAPSHOT'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+dependencyManagement {
+    imports {
+        mavenBom "org.springframework.boot:spring-boot-dependencies:3.0.6"
+        mavenBom "org.springframework.cloud:spring-cloud-dependencies:2022.0.0.0"
+        mavenBom "com.alibaba.cloud:spring-cloud-alibaba-dependencies:2022.0.0.0"
+    }
+}
+
+
+allprojects {
+    repositories {
+        mavenLocal()
+        mavenCentral()
+        maven { url 'https://jitpack.io' }
+        maven { url 'https://s01.oss.sonatype.org/content/repositories/releases/' }
+        maven { url 'https://maven.aliyun.com/repository/public' }
+        maven { url 'https://oss.sonatype.org/content/repositories/releases/' }
+    }
+}
+
+dependencies {
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa:3.0.6'
+
+    implementation 'org.springframework.boot:spring-boot-starter-web:3.0.6'
+    implementation 'org.hibernate:hibernate-core:6.1.7.Final'
+    runtimeOnly 'com.mysql:mysql-connector-j:8.1.0'
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+
+    implementation 'com.alibaba:druid-spring-boot-3-starter:1.2.21'
+    implementation 'org.springframework.boot:spring-boot-starter-data-redis'
+    implementation 'org.springframework.boot:spring-boot-starter-cache:3.0.6'
+    implementation 'cn.dev33:sa-token-redis-jackson:1.44.0'
+    implementation 'org.apache.commons:commons-pool2:2.11.1'
+
+    implementation 'com.alibaba.cloud:spring-cloud-starter-alibaba-nacos-discovery:2022.0.0.0'
+    implementation 'com.alibaba.cloud:spring-cloud-starter-alibaba-nacos-config:2022.0.0.0'
+    implementation 'io.seata:seata-spring-boot-starter:2.0.0'
+
+
+
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+}
